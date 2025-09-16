@@ -1,0 +1,47 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"details": "反转一个字符串。输入 \"abcde\"，输出 \"edcba\"",
+			"kind": "dev",
+			"methods": {},
+			"title": "RomanToInt",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contract/RomanToInt.sol": "ReverseString"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contract/RomanToInt.sol": {
+			"keccak256": "0xfe386319870ad4b08bf06ef36c403fd39be1140048db3447ca97fd9c7751a8d9",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://cf2e3239271ad46305278eeb3406bc00223b977f00978f9f3c20b1fded54f150",
+				"dweb:/ipfs/QmZKQLmcsUUizeEEzBfNYQGBjuVmRSdjdyyS2MwumRaJgf"
+			]
+		}
+	},
+	"version": 1
+}
